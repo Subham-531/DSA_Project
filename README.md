@@ -2,7 +2,7 @@
 
 An interactive web application that visually simulates **Linked List**, **Stack**, and **Queue** operations with rich animations, sound effects, and step-by-step mode.
 
-> Built with ❤️ by **Subham Kumar** and **Subham Panigarhi** | Submitted to **Navreet Kaur Mam**
+> Built with ❤️ by **Subham Kumar** | Submitted to **Navreet Kaur Mam**
 
 ---
 
