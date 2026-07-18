@@ -57,6 +57,9 @@ git clone https://github.com/Subham-531/DSA_Project.git
 
 # Open in browser
 open DSA_Project/index.html
+
+# Direct Link of Project
+https://dsa-project-indol.vercel.app/
 ```
 
 Or double-click `index.html` in your file manager.
